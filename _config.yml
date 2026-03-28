@@ -98,7 +98,7 @@ ignore:
 ## Themes: https://hexo.io/themes/
 theme: butterfly
 
-# Deployment
+# Deployment1
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: ''
